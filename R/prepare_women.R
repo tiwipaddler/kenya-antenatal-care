@@ -46,6 +46,8 @@ prepare_women <- function(data) {
       if_else(data$v501 %in% 1:2, "In a union", "Not in a union"),
       c("In a union", "Not in a union")
     ),
+    age_years = age,
+    births = data$bord_01,
     months_since_birth = data$b19_01,
     in_window = !is.na(months_since_birth) & months_since_birth < 24,
     # 98 is "don't know" and 99 is missing.
