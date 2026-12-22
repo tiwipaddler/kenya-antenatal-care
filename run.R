@@ -1,6 +1,5 @@
 # Runs the whole analysis on one data source:
 #   Rscript run.R practice
-#   Rscript run.R kenada
 #   Rscript run.R dhs
 
 suppressPackageStartupMessages({
@@ -47,5 +46,4 @@ save_table(find_priorities(adjusted, describe_groups(main)), "priority_groups")
 save_table(check_robustness(design), "robustness")
 save_figure(adjusted, file.path(output, "adjusted_percentages.png"), practice)
 
-writeLines(paste("Data source:", data_source), file.path(output, "data_source.txt"))
 message("Finished. Results are in ", output)

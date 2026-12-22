@@ -16,11 +16,7 @@ characteristics <- c(
 prepare_women <- function(data) {
   absent <- setdiff(required_variables, names(data))
   if (length(absent) > 0) {
-    stop(
-      "Variables not found: ", paste(absent, collapse = ", "),
-      ". Look for them with find_variables.R, then add them to R/read_women.R",
-      call. = FALSE
-    )
+    stop("Variables not found: ", paste(absent, collapse = ", "), call. = FALSE)
   }
   county <- haven::as_factor(data$v024)
   data <- haven::zap_labels(data[required_variables])
