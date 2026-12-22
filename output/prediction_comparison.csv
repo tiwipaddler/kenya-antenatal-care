@@ -1,0 +1,8 @@
+"measure","value","low","high"
+"forest_reached",0.347,0.318,0.374
+"logistic_reached",0.35,0.324,0.384
+"poorest_reached",0.317,0.271,0.354
+"poorest_followed_up",0.21,0.184,0.236
+"forest_auc",0.645,0.609,0.681
+"logistic_auc",0.676,0.644,0.709
+"forest_minus_logistic",-0.004,-0.034,0.016

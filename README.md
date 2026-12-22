@@ -14,7 +14,7 @@ The data is the 2025-26 Kenya Mini Demographic and Health Survey, and the analys
 
 **The analysis**
 
-4. [`run.R`](run.R) is the only file you need to run. It calls the ones below in order.
+4. [`run.R`](run.R) runs the main analysis. It calls the ones below in order.
 5. [`R/read_women.R`](R/read_women.R) opens the survey file.
 6. [`R/prepare_women.R`](R/prepare_women.R) keeps women who gave birth in the last two years, deals with "don't know" answers and creates the groups I compare. It also sets up the weights and clusters. The survey visited clusters of homes, not people picked at random across the country, and ignoring that would make the results look more certain than they are.
 7. [`R/compare_with_report.R`](R/compare_with_report.R) works out the national figure and compares it with the official report. If they are more than one point apart, everything stops.
@@ -22,10 +22,15 @@ The data is the 2025-26 Kenya Mini Demographic and Health Survey, and the analys
 9. [`R/model_visits.R`](R/model_visits.R) runs the logistic regression, which compares women who are alike in other ways. It then repeats it with different choices to see if the answer changes.
 10. [`R/save_figure.R`](R/save_figure.R) draws the chart below.
 
+**Can we tell early who will miss out?**
+
+11. [`prediction_plan.md`](prediction_plan.md) sets out how I would test this, and what would count as good enough. I put it on GitHub before running it on the real data.
+12. [`predict.R`](predict.R) runs the test, using the functions in [`R/predict_visits.R`](R/predict_visits.R). It compares a machine learning model with a simple one.
+
 **Checking and results**
 
-11. [`tests/`](tests/) checks the definitions, for example that code 98 is read as "don't know" and not as 98 visits.
-13. [`output/`](output/) holds the tables and the chart. They are totals for groups, never individual women.
+13. [`tests/`](tests/) checks the definitions, for example that code 98 is read as "don't know" and not as 98 visits.
+14. [`output/`](output/) holds the tables and the chart. They are totals for groups, never individual women.
 
 ## What I found
 
@@ -53,6 +58,23 @@ The poorest fifth are nearly as likely to miss out, and there are twice as many 
 
 But I wouldn't spend the money yet. I'd need to know what it costs to find and follow up each woman, and how many of them would then make it to four visits. If the problem is bus fare or clinic fees, sending reminders won't help. A survey can't tell me that. A small trial could.
 
+### Could a nurse spot them at the first visit?
+
+I gave two models what a nurse could ask on the first day: age, births, schooling, wealth, home, county and whether there is a partner. One was a random forest, which is machine learning. The other was ordinary logistic regression. Each was tested on areas it had never seen.
+
+If a programme could follow up one woman in five:
+
+| Who it follows up | Share of the women who miss out that it would reach |
+|---|---|
+| Anyone, at random | 20% |
+| The poorest fifth | 32% |
+| Women picked by the random forest | 35% |
+| Women picked by logistic regression | 35% |
+
+Machine learning was no better, so I would use the simpler model, because you can explain it to the nurse using it. And neither is far ahead of simply going to the poorest fifth. (That group is 21% of women, so it is a very slightly bigger group to follow up.)
+
+There is a bigger problem. The model would reach 46% of the rural women who miss out, but only 10% of those in towns. Women in towns are almost a third of everyone who misses out, so using it alone would leave most of them behind. I would want a separate way of finding them before anyone relied on this.
+
 ### Why I trust the numbers
 
 Before looking at any of this, I checked that I could get the same national figure as the official report. They have 72.4% of women with four or more visits and I have 72.1%. I compared 14 smaller groups as well, and the furthest out was 0.7 points. Mine are nearly all a touch lower. It may be because I count 17 women with no answer recorded as not having four visits.
@@ -66,13 +88,14 @@ I used four visits because that is what most reports use. The WHO now recommends
 Install R, then its packages:
 
 ```r
-install.packages(c("haven", "dplyr", "survey", "ggplot2", "testthat"))
+install.packages(c("haven", "dplyr", "survey", "ggplot2", "ranger", "testthat"))
 ```
 
 To try it with made-up data:
 
 ```bash
 Rscript run.R practice
+Rscript predict.R practice
 Rscript tests/testthat.R
 ```
 
@@ -80,6 +103,7 @@ For the real thing, ask the [DHS Program](https://dhsprogram.com) for the Kenya 
 
 ```bash
 Rscript run.R dhs
+Rscript predict.R dhs
 ```
 
 I built this with Claude, which wrote most of the code. The questions and the recommendation are mine.
