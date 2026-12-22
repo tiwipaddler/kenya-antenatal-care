@@ -1,0 +1,9 @@
+data/*
+!data/README.md
+output/practice/
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.DS_Store
+*.patch

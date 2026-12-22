@@ -1,0 +1,14 @@
+"characteristic","group","odds_ratio_alone","low_alone","high_alone","odds_ratio_adjusted","low_adjusted","high_adjusted"
+"Education","Secondary",2.27,1.49,3.46,1.71,1.13,2.6
+"Education","Primary",3.01,1.99,4.54,1.91,1.22,2.99
+"Education","None",5.74,3.59,9.2,3.5,2.15,5.7
+"Household wealth","Richer",1.77,1.16,2.71,1.46,0.97,2.2
+"Household wealth","Middle",2.15,1.41,3.28,1.56,0.99,2.45
+"Household wealth","Poorer",3.08,2.06,4.6,1.93,1.24,3
+"Household wealth","Poorest",4.36,2.92,6.5,2.23,1.44,3.46
+"Home","Rural",2.01,1.6,2.53,1.11,0.82,1.51
+"Age at the birth","Under 20",1.48,1.12,1.95,1.23,0.89,1.7
+"Age at the birth","35 and over",1.51,1.19,1.91,1.16,0.89,1.52
+"Birth order","Second or third",1.02,0.8,1.29,1.23,0.88,1.7
+"Birth order","Fourth or later",1.77,1.39,2.25,1.48,0.98,2.24
+"Marital status","Not in a union",1.61,1.31,1.97,1.81,1.42,2.31

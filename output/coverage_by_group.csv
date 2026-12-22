@@ -1,0 +1,20 @@
+"characteristic","group","women","under_four_percent","low","high","share_of_all_under_four"
+"Education","Higher",677,13.8,9.9,18.9,10
+"Education","Secondary",1635,26.6,24,29.5,42.8
+"Education","Primary",1149,32.5,28.8,36.4,31.9
+"Education","None",801,47.8,41,54.8,15.3
+"Household wealth","Richest",427,14,10.1,19.1,9.8
+"Household wealth","Richer",725,22.4,18.7,26.7,18.7
+"Household wealth","Middle",804,26,22.4,30,17.1
+"Household wealth","Poorer",871,33.4,30.1,36.9,22.7
+"Household wealth","Poorest",1435,41.5,37.8,45.3,31.7
+"Home","Urban",1259,19.8,16.7,23.3,30.7
+"Home","Rural",3003,33.2,31,35.4,69.3
+"Age at the birth","20 to 34",3087,25.3,23.2,27.5,68
+"Age at the birth","Under 20",511,33.4,28.2,39.1,15.1
+"Age at the birth","35 and over",664,33.8,29,39,16.9
+"Birth order","First",1173,24.3,21.2,27.7,28
+"Birth order","Second or third",1688,24.6,22,27.5,38.3
+"Birth order","Fourth or later",1401,36.3,32.5,40.2,33.6
+"Marital status","In a union",3426,25.5,23.4,27.6,73.6
+"Marital status","Not in a union",836,35.5,31.5,39.7,26.4

@@ -1,0 +1,20 @@
+"characteristic","group","adjusted_percent","low","high"
+"Education","Higher",18,12.4,23.6
+"Education","Secondary",26.9,24,29.9
+"Education","Primary",29.1,25.3,32.8
+"Education","None",42.3,36.9,47.6
+"Household wealth","Richest",18.9,13.5,24.4
+"Household wealth","Richer",25.2,21,29.4
+"Household wealth","Middle",26.4,22.4,30.4
+"Household wealth","Poorer",30.5,26.6,34.5
+"Household wealth","Poorest",33.6,29.1,38.1
+"Home","Urban",26.2,21.5,30.9
+"Home","Rural",28.2,25.9,30.6
+"Age at the birth","20 to 34",26.5,24.2,28.9
+"Age at the birth","Under 20",30.5,24.5,36.5
+"Age at the birth","35 and over",29.4,24.5,34.2
+"Birth order","First",24,19.6,28.3
+"Birth order","Second or third",27.6,24.6,30.7
+"Birth order","Fourth or later",31.3,26.4,36.2
+"Marital status","In a union",25.1,22.9,27.3
+"Marital status","Not in a union",36.8,32,41.5

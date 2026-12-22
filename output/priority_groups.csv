@@ -1,0 +1,20 @@
+"characteristic","group","adjusted_percent","points_above_best","share_of_all_under_four","priority"
+"Education","Higher",18,0,10,FALSE
+"Education","Secondary",26.9,8.9,42.8,FALSE
+"Education","Primary",29.1,11.1,31.9,TRUE
+"Education","None",42.3,24.3,15.3,TRUE
+"Household wealth","Richest",18.9,0,9.8,FALSE
+"Household wealth","Richer",25.2,6.3,18.7,FALSE
+"Household wealth","Middle",26.4,7.5,17.1,FALSE
+"Household wealth","Poorer",30.5,11.6,22.7,TRUE
+"Household wealth","Poorest",33.6,14.7,31.7,TRUE
+"Home","Urban",26.2,0,30.7,FALSE
+"Home","Rural",28.2,2,69.3,FALSE
+"Age at the birth","20 to 34",26.5,0,68,FALSE
+"Age at the birth","Under 20",30.5,4,15.1,FALSE
+"Age at the birth","35 and over",29.4,2.9,16.9,FALSE
+"Birth order","First",24,0,28,FALSE
+"Birth order","Second or third",27.6,3.6,38.3,FALSE
+"Birth order","Fourth or later",31.3,7.3,33.6,FALSE
+"Marital status","In a union",25.1,0,73.6,FALSE
+"Marital status","Not in a union",36.8,11.7,26.4,TRUE
